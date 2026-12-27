@@ -371,6 +371,12 @@ private fun Detail(raw: String, tick: Int, close: () -> Unit, refresh: () -> Uni
             }
             OutlinedButton(onClick = {
                 ctx.getSystemService(ClipboardManager::class.java)
+                    .setPrimaryClip(ClipData.newPlainText("number", c.info.key))
+                ctx.toast("Number copied. Paste it on Truecaller, then save the name here.")
+                ctx.start(Intent(Intent.ACTION_VIEW, Uri.parse("https://www.truecaller.com/reverse-phone-number-lookup")))
+            }) { Text("Truecaller website") }
+            OutlinedButton(onClick = {
+                ctx.getSystemService(ClipboardManager::class.java)
                     .setPrimaryClip(ClipData.newPlainText("number", c.info.display.filter { it.isDigit() }))
                 ctx.toast("Number copied. Paste it on the PDRM page.")
                 ctx.start(Intent(Intent.ACTION_VIEW, Uri.parse("https://semakmule.rmp.gov.my/")))
