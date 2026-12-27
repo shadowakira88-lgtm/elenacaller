@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_bg">#0B2A5B</color>
+    <style name="Theme.ElenaCaller" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0B1626</item>
+        <item name="android:navigationBarColor">#14243B</item>
+        <item name="android:windowBackground">#0B1626</item>
+    </style>
+</resources>
