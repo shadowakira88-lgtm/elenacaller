@@ -1,0 +1,105 @@
+{
+ "known": [
+  {
+   "name": "Maybank fraud hotline",
+   "number": "0358914744"
+  },
+  {
+   "name": "CIMB Bank",
+   "number": "0362047788"
+  },
+  {
+   "name": "RHB Bank",
+   "number": "0392068118"
+  },
+  {
+   "name": "Hong Leong Bank",
+   "number": "0376268899"
+  },
+  {
+   "name": "Bank Islam",
+   "number": "0326900900"
+  },
+  {
+   "name": "AmBank",
+   "number": "0321788888"
+  },
+  {
+   "name": "BSN",
+   "number": "0326131900"
+  },
+  {
+   "name": "Bank Negara (BNMTELELINK)",
+   "number": "1300885465"
+  },
+  {
+   "name": "AKPK",
+   "number": "1800882575"
+  },
+  {
+   "name": "PERKESO",
+   "number": "1300228000"
+  },
+  {
+   "name": "KWSP / EPF",
+   "number": "0389226000"
+  },
+  {
+   "name": "LHDN",
+   "number": "0389111000"
+  },
+  {
+   "name": "MyGCC government call centre",
+   "number": "0380008000"
+  },
+  {
+   "name": "SPRM / MACC",
+   "number": "1800886000"
+  },
+  {
+   "name": "KPDN",
+   "number": "1800886800"
+  },
+  {
+   "name": "MCMC",
+   "number": "1800188030"
+  },
+  {
+   "name": "CyberSecurity Malaysia (Cyber999)",
+   "number": "1300882999"
+  },
+  {
+   "name": "PLUSLine",
+   "number": "1800880000"
+  },
+  {
+   "name": "DBKL",
+   "number": "1800883255"
+  },
+  {
+   "name": "Gas Malaysia",
+   "number": "1800889119"
+  },
+  {
+   "name": "National Blood Centre",
+   "number": "0326132688"
+  },
+  {
+   "name": "TNB CareLine",
+   "number": "15454"
+  },
+  {
+   "name": "Air Selangor",
+   "number": "15300"
+  },
+  {
+   "name": "Talian Kasih",
+   "number": "15999"
+  },
+  {
+   "name": "National Scam Response Centre",
+   "number": "997"
+  }
+ ],
+ "spam": []
+}
