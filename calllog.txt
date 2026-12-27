@@ -1,0 +1,6 @@
+Row: 0 number=0358914744, type=3
+Row: 1 number=0123456789, type=3
+Row: 2 number=0123456789, type=3
+Row: 3 number=+2348031234567, type=3
+Row: 4 number=0123456789, type=6
+Row: 5 number=0377223344, type=3
